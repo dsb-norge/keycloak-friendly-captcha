@@ -23,7 +23,7 @@
         <versions-maven-plugin.version>2.26.0</versions-maven-plugin.version>
         <versions-maven-shade-plugin.version>3.6.2</versions-maven-shade-plugin.version>
         <versions-jacoco-maven-plugin.version>0.8.16</versions-jacoco-maven-plugin.version>
-        <versions-surefire.version>3.6.1</versions-surefire.version>
+        <versions-surefire.version>3.7.0</versions-surefire.version>
 
         <junit.version>5.14.5</junit.version>
         <mockito.version>5.25.0</mockito.version>
